@@ -44,10 +44,12 @@ const { name, id, weight, height, types, stats } = data;
   specialAttack.textContent = stats[3].base_stat;
   specialDefense.textContent = stats[4].base_stat;
   speed.textContent = stats[5].base_stat;
-  creatureTypes.innerHTML = types.map(obj => `<span>${obj.type.name[0].toUpperCase() + obj.type.name.slice(1)}</span>`).join(" ");
+  if (types.length === 1){
+  creatureTypes.innerHTML = `<span>${types.map(typeInfo => typeInfo.name).join(', ').toUpperCase()}</span>`;}
+  else{creatureTypes.innerHTML = `<span>${types.map(typeInfo => typeInfo.name.toUpperCase())[0]}</span> <span>${types.map(typeInfo => typeInfo.name.toUpperCase())[1]}</span>`}
 };
 
-searchBtn.addEventListener('click', e => {
+  searchBtn.addEventListener('click', e => {
   e.preventDefault();
   getCreature()
   });
@@ -67,6 +69,6 @@ clearBtn.addEventListener('click', () => {
   attack.textContent = '';
   defense.textContent = '';
   specialAttack.textContent = '';
-  specialDefense.textCon tent = '';
+  specialDefense.textContent = '';
   speed.textContent = '';
 });
