@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale = 1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Conrad's RPG Creature Search App</title>
+  </head>
+  <body>
+    <header>Search creatures by name or ID:</header>
+    <div class="search-bar">
+<input id="search-input" required placeholder="Search creatures" />
+<div class="buttons">
+<button id="search-button">Search</button>
+<button id="clear-button">Clear</button></div></div>
+
+  <div class="creature-name" id="creature-name"></div>
+<div class="creature-id" id="creature-id"></div>
+  <div class="weight" id="weight"></div>
+<div class="height" id="height"></div>
+  <div class="types" id="types"></div>
+
+<div class="table">
+  <table>
+<thead class="stats">
+<tr>
+  <th scope="col" class="heading1">Base</th>
+  <th scope="col" class="heading2">Stats</th>
+ </tr>
+  </thead>
+<tbody>
+<tr><th scope="row">HP</th><th id="hp"></th></tr>
+<tr><th scope="row" >Attack</th><th id="attack"></th></tr>
+<tr><th scope="row" >Defense</th><th id="defense"></th></tr>
+<tr><th scope="row" >Special Attack</th><th id="special-attack"></th></tr>
+<tr><th scope="row" >Special Defense</th><th id="special-defense"></th></tr>
+<tr><th scope="row" >Speed</th><th id="speed"></th></tr>
+  </tbody>
+</table>
+  </div>
+<script src="script.js"></script>
+  </body>
+</html>
