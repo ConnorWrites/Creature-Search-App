@@ -1,0 +1,12 @@
+body {background: rgb(10, 225, 255);}
+table {border: 2px, solid, blue; font-size: 3vh; margin-top: 15px;}
+header {font-size: max(min(20px), 3.2vw); text-align: center;}
+th {border: 1px, solid, black; text-align: left; padding: 1vh;
+font-size: max(min(20px), 2.4vw);}
+.search-bar {width: 100%; text-align: center; margin-top: 2vh; }
+input {font-size: max(min(20px), 2.8vw); width: 90%;}
+.table {display:flex; justify-content: center; text-align: center;}
+.heading1, .heading2 {font-size: max(min(20px), 2.8vw);}
+.buttons {margin-top: 1.5vh; }
+button {font-size: max(min(20px), 2.5vw); border-radius: 20%;}
+Die ding wat sukkel is die Creaturetypes. Sover ek kan sien werk alles behalwe daai een mooi.
